@@ -1,0 +1,8 @@
+outer_test_subject,selected_candidate,method,PCC,RMSE,n_windows,test_labels_used_for_training_or_selection
+14,wider_network,Source Only,0.05752073973417282,0.13942067325115204,819,False
+14,wider_network,Target Only,0.05885713919997215,0.17706221342086792,819,False
+14,wider_network,All,0.056310299783945084,0.172432079911232,819,False
+14,wider_network,Sum,0.057660140097141266,1.02994704246521,819,False
+14,wider_network,Max,0.05752073973417282,0.13942067325115204,819,False
+14,wider_network,Proportion,0.0575983566071044,0.15629543269979962,819,False
+14,wider_network,SoftMax,0.057520656858145974,0.1394214796188615,819,False
