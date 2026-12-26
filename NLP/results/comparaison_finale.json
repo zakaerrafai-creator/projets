@@ -1,0 +1,26 @@
+[
+  {
+    "modele":"TF-IDF + LinearSVC",
+    "accuracy":0.8235882059,
+    "precision_macro":0.8206791843,
+    "recall_macro":0.8210854497,
+    "f1_macro":0.817626683,
+    "f1_weighted":0.8233094488,
+    "train_time_s":1.1106131077,
+    "inference_time_s":0.0414009094,
+    "device":"CPU",
+    "mixed_precision":"Non"
+  },
+  {
+    "modele":null,
+    "accuracy":0.8585707146,
+    "precision_macro":0.8474101267,
+    "recall_macro":0.830003146,
+    "f1_macro":0.8278247816,
+    "f1_weighted":0.8499309862,
+    "train_time_s":304.6437292099,
+    "inference_time_s":10.3141365051,
+    "device":"cuda:0",
+    "mixed_precision":"FP16"
+  }
+]

@@ -1,0 +1,19 @@
+=== RESUME DE L'EXPLORATION BANKING77 ===
+
+Train : 10003 lignes, 3 colonnes
+Test  : 3080 lignes, 3 colonnes
+Colonnes : ['text', 'label', 'text_length']
+Valeurs manquantes train : {'text': 0, 'label': 0, 'text_length': 0}
+Valeurs manquantes test  : {'text': 0, 'label': 0, 'text_length': 0}
+Nombre de classes train : 77
+Nombre de classes test  : 77
+Labels communs : 77
+Train longueur texte - min: 13, max: 433, moyenne: 59.47, mediane: 47.0
+Test  longueur texte - min: 13, max: 368, moyenne: 54.23, mediane: 45.0
+Train - classe min: 23 (35), classe max: 15 (187)
+
+Fichiers graphiques generes :
+- results/longueur_textes.png
+- results/repartition_classes_train.png
+- results/repartition_classes_test.png
+- results/comparaison_proportions_train_test.png

@@ -1,0 +1,33 @@
+======================================================================
+COMPARAISON FINALE : TF-IDF + LinearSVC vs DistilBERT
+======================================================================
+
+Jeu de validation identique : 2 001 exemples, 77 classes, split 80/20 stratifie (random_state=42)
+
+--- TF-IDF + LinearSVC ---
+  Accuracy       : 0.8236
+  F1 macro       : 0.8176
+  F1 weighted    : 0.8233
+  Temps entrainement (s) : 1.11
+  Temps inference (s)    : 0.0414
+  Appareil         : CPU
+
+--- DistilBERT ---
+  Accuracy       : 0.8586
+  F1 macro       : 0.8278
+  F1 weighted    : 0.8499
+  Temps entrainement (s) : 304.64 (~5.1 min)
+  Temps inference (s)    : 10.314
+  Appareil         : cuda:0 (GPU RTX 4050)
+  Precision mixte  : FP16
+
+--- Differences (DistilBERT - TF-IDF + SVM) ---
+  delta Accuracy     : +0.0350
+  delta F1 macro     : +0.0102
+  delta F1 weighted  : +0.0266
+
+Conclusion : DistilBERT est legerement superieur en performance,
+mais TF-IDF + SVM est beaucoup plus rapide et leger.
+Le choix depend du compromis performance vs cout de calcul.
+
+test.parquet n a pas ete consulte a cette etape.

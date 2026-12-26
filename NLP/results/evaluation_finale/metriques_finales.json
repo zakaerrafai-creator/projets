@@ -1,0 +1,24 @@
+{
+  "tfidf": {
+    "accuracy": 0.8457792207792207,
+    "precision_macro": 0.8516235481561432,
+    "recall_macro": 0.8457792207792207,
+    "f1_macro": 0.8451415343671953,
+    "f1_weighted": 0.8451415343671953,
+    "train_time_s": null,
+    "inference_time_s": 0.0366208553314209,
+    "inference_ms_per_example": 0.011889888094617175,
+    "n_examples": 3080
+  },
+  "distilbert": {
+    "accuracy": 0.8373376623376624,
+    "precision_macro": 0.835060992848817,
+    "recall_macro": 0.8373376623376625,
+    "f1_macro": 0.8242790244117121,
+    "f1_weighted": 0.8242790244117122,
+    "train_time_s": null,
+    "inference_time_s": 4.382390975952148,
+    "inference_ms_per_example": 1.4228542129714767,
+    "n_examples": 3080
+  }
+}
