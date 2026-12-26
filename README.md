@@ -1,68 +1,100 @@
 # 🏥 Projets d'Ingénierie en Santé & Intelligence Artificielle
 
-Bienvenue sur mon portfolio de projets. Je suis **Zakaria Errafai Gnani**, élève ingénieur en **Santé et Technologies** à l'**EPISEN (UPEC)**, spécialisé en **Intelligence Artificielle**. 
+Bienvenue sur mon portfolio de projets !
 
-Ce dépôt rassemble les codes sources et les démonstrations de mes principaux travaux académiques et personnels, combinant le développement logiciel, le traitement de signaux/images médicaux et l'intelligence artificielle appliquée à la santé.
+Je suis **Zakaria Errafai Gnani**, élève ingénieur en dernière année à l'**EPISEN – UPEC**, spécialisé en **Intelligence Artificielle**, avec un intérêt particulier pour ses applications dans les technologies de la santé.
+
+Ce dépôt rassemble mes projets académiques et personnels autour de l'**Intelligence Artificielle, du Machine Learning, du Deep Learning, de la Data Science et du développement logiciel**. Il illustre ma capacité à concevoir, développer et évaluer des solutions intelligentes répondant à des problématiques concrètes.
 
 ---
 
-## 🚀 Vue d'ensemble des Projets
+## 🚀 Vue d'ensemble des projets
 
 ### 🛸 1. TransCare — Supervision de Drone Médical en Temps Réel
-* **Description** : Conception et simulation d'un système de drone autonome destiné à transporter des médicaments de manière rapide, sécurisée et traçable entre les différents services d'un hôpital afin de soulager le personnel médical.
-* **Fonctionnalités clés** : 
-  * Interface de supervision en temps réel de la trajectoire et de l'état du drone.
-  * Algorithmes d'évitement d'obstacles et planification de trajectoires sécurisées.
-* **Technologies** : Python, C++, Webots / Outils de simulation de drone.
 
----
+- **Description :** Conception et simulation d'un système de drone autonome destiné au transport sécurisé et traçable de médicaments entre les différents services d'un hôpital.
+- **Fonctionnalités :**
+  - Interface de supervision en temps réel de la trajectoire et de l'état du drone.
+  - Algorithmes d'évitement d'obstacles et de planification de trajectoires.
+- **Technologies :** Python, C++, Webots, simulation robotique.
 
 ### 💻 2. PROJETMAI — Application de Télémédecine Full-Stack
-* **Description** : Une plateforme complète de télémédecine permettant la mise en relation, la consultation à distance et le suivi standardisé des patients.
-* **Fonctionnalités clés** :
-  * Communication vidéo et audio en temps réel bidirectionnelle.
-  * Messagerie instantanée et échange d'événements à faible latence.
-  * Structuration des données de santé selon les standards internationaux pour l'interopérabilité des systèmes d'information hospitaliers (SIH).
-* **Technologies & Protocoles** : WebRTC, Socket.io, HL7 FHIR R5, LOINC, UCUM, Node.js / React (Full-Stack).
+
+- **Description :** Développement d'une plateforme de télémédecine permettant la consultation à distance et le suivi des patients.
+- **Fonctionnalités :**
+  - Communication audio et vidéo en temps réel.
+  - Messagerie instantanée et échange d'événements.
+  - Structuration des données de santé pour favoriser l'interopérabilité des systèmes hospitaliers.
+- **Technologies :** React, Node.js, WebRTC, Socket.io, HL7 FHIR R5, LOINC, UCUM.
+
+### 👵 3. Voisin'Âge — Hackathon IA | 4e sur 20 équipes
+
+- **Description :** Projet développé en 48 heures lors du Hackathon de février 2026. Plateforme d'entraide locale visant à lutter contre l'isolement social des seniors et à favoriser leur maintien à domicile.
+- **Fonctionnalités :**
+  - Système de mise en relation et d'appariement intelligent.
+  - Prise en compte de critères sociaux, environnementaux et éthiques.
+  - Interface accessible et ergonomique adaptée aux personnes âgées.
+- **Technologies :** Python, Intelligence Artificielle, Machine Learning, UI/UX.
+
+### 🚶 4. Piet — Détection et Comptage de Piétons par IA
+
+- **Description :** Développement d'un système de vision par ordinateur pour détecter, suivre et compter les piétons dans des flux vidéo.
+- **Fonctionnalités :**
+  - Détection d'objets par Deep Learning.
+  - Suivi des trajectoires (*object tracking*).
+  - Comptage des personnes franchissant une ligne ou présentes dans une zone définie.
+- **Technologies :** Python, OpenCV, YOLO, PyTorch.
+
+### 📈 5. Joga_Bonito (Protot4) — Traitement de Signaux Physiologiques
+
+- **Description :** Développement d'un outil d'analyse de signaux physiologiques dans le contexte de l'ingénierie biomédicale.
+- **Fonctionnalités :**
+  - Interface interactive de visualisation des signaux.
+  - Filtrage passe-bas et passe-haut.
+  - Réduction du bruit et correction des artefacts.
+- **Technologies :** MATLAB, Simulink, Python, SciPy, NumPy.
+
+### 🧠 6. NLP — Classification d'Intentions Bancaires
+
+- **Description :** Conception et comparaison de modèles NLP pour classifier automatiquement des requêtes clients à partir du jeu de données BANKING77 (13 083 requêtes, 77 catégories).
+- **Approches évaluées :**
+  - TF-IDF avec LinearSVC.
+  - Fine-tuning de DistilBERT.
+- **Résultats :**
+  - F1-score macro de 84,51 % avec LinearSVC.
+  - F1-score macro de 82,43 % avec DistilBERT.
+  - Comparaison des performances et des temps d'inférence.
+- **Technologies :** Python, NLP, Scikit-learn, Transformers, Hugging Face, PyTorch.
 
 ---
 
-### 👵 3. Voisin'Âge — Hackathon Maintien à Domicile (Finaliste 4ème/20)
-* **Description** : Projet développé en **48 heures** chrono lors du Hackathon de Février 2026. L'application vise à lutter activement contre l'isolement social des seniors à travers une plateforme d'entraide locale et de mise en relation éthique.
-* **Fonctionnalités clés** :
-  * Algorithme d'appariement basé sur une IA éthique respectant les critères environnementaux, sociaux et de gouvernance (Normes ESG).
-  * Interface simplifiée, accessible et ergonomique adaptée aux personnes âgées.
-* **Technologies** : Python, Frameworks d'IA / Machine Learning, UI/UX accessible.
+## 🛠️ Compétences techniques
+
+| Domaine | Technologies et compétences |
+|---|---|
+| **Langages** | Python, Java, C/C++, SQL, HTML/CSS, Shell |
+| **IA & Data Science** | Machine Learning, Deep Learning, NLP, Computer Vision, Reinforcement Learning |
+| **LLM & IA générative** | LLM, Prompt Engineering, RAG |
+| **Data & traitement du signal** | NumPy, Pandas, Scikit-learn, SciPy, MATLAB |
+| **Développement** | React, Node.js, FastAPI |
+| **Santé numérique** | HL7 FHIR R5, LOINC, UCUM |
+| **Cloud & DevOps** | Git, Linux, Docker, AWS, Azure |
 
 ---
 
-### 🚶‍♂️ 4. Piet — Détection et Comptage de Piétons par Intelligence Artificielle
-* **Description** : Système d'analyse vidéo intelligent orienté vers la vision par ordinateur (*Computer Vision*) appliqué à la détection, au suivi (*tracking*) et au comptage en temps réel des flux de piétons.
-* **Fonctionnalités clés** :
-  * Détection d'objets (piétons) via Deep Learning.
-  * Algorithme de suivi de trajectoire pour compter précisément le nombre de personnes franchissant une ligne ou présentes dans une zone.
-* **Technologies** : Python, OpenCV, YOLO / PyTorch.
+## 🎓 Formation
 
----
-
-### 📈 5. Joga_Bonito (Protot4) — Interface de Traitement de Signaux Physiologiques
-* **Description** : Outil d'analyse avancée destiné à l'ingénierie biomédicale. Le traitement du signal constitue aujourd'hui un domaine fondamental dans les sciences de l'ingénieur, et plus particulièrement dans le secteur des technologies pour la santé. De nombreux dispositifs médicaux reposent sur l'analyse et l'interprétation de signaux physiques afin de fournir des informations pertinentes sur l'état d'un patient (signaux électriques, mécaniques, acoustiques ou biologiques).
-* **Fonctionnalités clés** :
-  * Interface homme-machine (IHM) interactive pour visualiser les signaux physiologiques bruts.
-  * Algorithmes de filtrage (passe-bas, passe-haut, élimination du bruit de fond) et de correction des artefacts.
-* **Technologies** : MATLAB, Simulink / Python (SciPy, NumPy).
-
----
-
-## 🛠️ Compétences Globales Illustrées Ici
-* **Langages** : Python, Java, C/C++, SQL, HTML/CSS, Shell
-* **IA & Data** : Machine Learning, Deep Learning, Reinforcement Learning, OpenCV
-* **Interopérabilité & Santé** : HL7 FHIR R5, LOINC, UCUM
-* **Outils & DevOps** : Git, Linux, Docker, AWS/Azure, MATLAB / Simulink
+**EPISEN – Université Paris-Est Créteil (UPEC)**  
+Diplôme d'ingénieur en Santé et Technologies — spécialisation Intelligence Artificielle.
 
 ---
 
 ## 📬 Contact
-* **Auteur** : Zakaria Errafai Gnani
-* **Email** : [zakaerrafai@gmail.com](mailto:zakaerrafai@gmail.com)
-* **Formation** : EPISEN - UPEC (Santé et Technologies, IA
+
+- **Email :** [zakaerrafai@gmail.com](mailto:zakaerrafai@gmail.com)
+- **LinkedIn :** [Mon profil LinkedIn](https://www.linkedin.com/in/zakaria-errafai-gnani-31a6a1328/)
+- **GitHub :** [zakaerrafai-creator](https://github.com/zakaerrafai-creator)
+
+---
+
+*Portfolio de projets académiques et personnels — Intelligence Artificielle, Data Science et Technologies de la Santé.*
