@@ -65,7 +65,29 @@ Ce dépôt rassemble mes projets académiques et personnels autour de l'**Intell
   - F1-score macro de 82,43 % avec DistilBERT.
   - Comparaison des performances et des temps d'inférence.
 - **Technologies :** Python, NLP, Scikit-learn, Transformers, Hugging Face, PyTorch.
+🧠 7. R6 — Prédiction de la Somnolence par EEG et Adaptation Inter-Sujets
 
+Description : Étude de la prédiction du niveau de somnolence à partir de signaux électroencéphalographiques (EEG), avec le PERCLOS comme variable cible. Le projet explore la généralisation des modèles entre différents sujets et environnements.
+
+Prétraitement et extraction des caractéristiques :
+
+Découpage des signaux EEG en fenêtres de 8 secondes.
+
+Analyse de 18 canaux EEG et de 5 bandes de fréquence.
+
+Extraction de 90 caractéristiques par fenêtre à partir de la Differential Entropy (DE).
+
+Approches évaluées :
+
+Modèle de référence Ridge avec validation Leave-One-Subject-Out (LOSO).
+
+Alignement des caractéristiques pour réduire les différences inter-sujets.
+
+Calibration sur le sujet cible et exploration d'une extension utilisant les labels PERCLOS initiaux.
+
+Évaluation : Comparaison des performances de régression à l'aide de la RMSE.
+
+Technologies : Python, MNE, NumPy, SciPy, Scikit-learn, Matplotlib, EEG, Signal Processing, Machine Learning, Domain Adaptation.
 ---
 
 ## 🛠️ Compétences techniques
